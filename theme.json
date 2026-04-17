@@ -1,0 +1,10 @@
+{
+  "brand_personality": "Elegant, professional, reliable, sophisticated",
+  "primary_color": "indigo",
+  "secondary_color": "emerald",
+  "hero_gradient": "from-indigo-900 via-indigo-800 to-indigo-950",
+  "contact_gradient": "from-emerald-900 via-emerald-800 to-emerald-950",
+  "font_heading": "Playfair Display",
+  "font_body": "Inter",
+  "font_google_import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600&display=swap');"
+}
